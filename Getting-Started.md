@@ -1,11 +1,4 @@
-`rlil` is a library for reinforcement learning (RL) and imitation learning (IL) research. 
-
-**This library is developed from [Autonomous Learning Library (ALL)](https://github.com/cpnota/autonomous-learning-library/tree/master/all).**
-
-Some modules such as `Approximation`, `Agent` and `presets` are almost the same as `ALL`.
-For the basic concepts of them, see the original documentation: https://autonomous-learning-library.readthedocs.io/en/stable/. 
-
-## Installation
+# Installation
 
 You can install from source:
 
@@ -15,13 +8,10 @@ cd pytorch-rl-il
 pip install -e .
 ```
 
+# Training
+
 Follow the installation instruction above, and then get started in the [scripts](scripts) folder.
-
-### Training
-
-The [scripts/continuous](scripts/continuous) folder includes the training scripts for continuous environment. See the Algorithms section above for instructions on how to run them. 
-
-**Example**:
+The [scripts/continuous](scripts/continuous) folder includes the training scripts for continuous environment. 
 
 The following code uses PPO to train an agent for 60 minutes.
 The option `--num_workers` allows you to specify the number of workers for distributed sampling.
@@ -42,7 +32,7 @@ tensorboard --logdir runs/[exp_info]
 and opening your browser to http://localhost:6006.
 The tensorboard records not only the learning curve, but also presets' parameters and settings related to the experiment, such as git diffs.
 
-![tensorboard](assets/TensorBoard.gif)
+![tensorboard](https://github.com/syuntoku14/pytorch-rl-il/blob/develop/assets/TensorBoard.gif)
 
 After the training, you can draw the learning curve by `scripts/plot.py`:
 
