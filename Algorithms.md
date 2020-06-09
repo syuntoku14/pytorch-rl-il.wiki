@@ -77,7 +77,7 @@ ddpg(n_step=5, prioritized=True)
 ddpg(apex=True)
 ```
 
-The implementation of Ape-X is not same as the original paper since `rlil` uses episodic training.
+The implementation of Ape-X is not the same as the original paper since `rlil` uses episodic training.
 The implemented Ape-X is unstable and sensitive to the mini-batch size. See [this issue](https://github.com/syuntoku14/pytorch-rl-il/issues/4#issue-628178561).
 
 - [x] [`Noisy Networks for Exploration`](https://arxiv.org/abs/1706.10295), [code](rlil/nn/__init__.py)
