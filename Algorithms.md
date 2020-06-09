@@ -1,7 +1,4 @@
-
-## Algorithms
-
-### Online RL
+# Online RL
 
 These algorithms are run online and do not require demonstrations.
 
@@ -19,7 +16,7 @@ python scripts/continuous/online.py [env] [agent] [options]
 - [ ] [`Trust Region Policy Optimization (TRPO)`](https://arxiv.org/abs/1502.05477)
 
 
-### Model-based RL
+# Model-based RL
 
 You can test the algorithms by:
 
@@ -30,7 +27,7 @@ python scripts/continuous/online.py [env] [agent] [options]
 - [x] [`Neural Network Dynamics for Model-Based Deep Reinforcement Learning with Model-Free Fine-Tuning`](https://arxiv.org/abs/1708.02596), [code](rlil/agents/rs_mpc.py)
 
 
-### Learning from demonstrations
+# Learning from demonstrations
 
 The following offline IL and RL algorithms train an agent with a demonstration and do not require any interaction with the environment.
 
@@ -40,12 +37,12 @@ You can test the algorithms by:
 python scripts/continuous/online.py [env] [agent] [path to the directory which includes transitions.pkl]
 ```
 
-#### Offline IL
+## Offline IL
 
 - [x] `Behavioral Cloning (BC)`, [code](rlil/agents/bc.py)
 - [x] `VAE Behavioral Cloning (VAE-BC)`, [code](rlil/agents/vae_bc.py)
 
-#### Offline RL
+## Offline RL
 
 These offline rl implementations should be incorrect and the result doesn't follow the result of the original paper.
 Any contributions and suggestions are welcome.
@@ -55,7 +52,7 @@ Any contributions and suggestions are welcome.
 - [x] [`Behavior Regularized Actor Critic (BRAC)`](https://arxiv.org/abs/1911.11361), [code](rlil/agents/brac.py)
 
 
-#### Online IL
+## Online IL
 
 The online IL algorithms train an agent with a demonstration and interactions with the environment.
 
@@ -70,7 +67,7 @@ python scripts/continuous/online_il.py [env] [agent (e.g. gail)] [base_agent (e.
 - [x] [`Soft Q Imitation Learning (SQIL)`](https://arxiv.org/abs/1905.11108), [code](rlil/memory/sqil_wrapper.py)
 
 
-### Others
+# Others
 
 Currently, DDPG, TD3 and SAC can be combined with M-step, PER and Ape-X. To enable them, just pass `n_step`, `prioritized` or `use_apex` argument to the preset. For example,
 
