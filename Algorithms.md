@@ -18,7 +18,6 @@ python scripts/continuous/online.py [env] [agent] [options]
 - [x] [`Proximal Policy Optimization Algorithms (PPO)`](https://arxiv.org/abs/1707.06347), [code](rlil/agents/ppo.py)
 - [ ] [`Trust Region Policy Optimization (TRPO)`](https://arxiv.org/abs/1502.05477)
 
-![continuous_control](assets/continuous.png)
 
 ### Model-based RL
 
@@ -30,7 +29,6 @@ python scripts/continuous/online.py [env] [agent] [options]
 
 - [x] [`Neural Network Dynamics for Model-Based Deep Reinforcement Learning with Model-Free Fine-Tuning`](https://arxiv.org/abs/1708.02596), [code](rlil/agents/rs_mpc.py)
 
-![mbrl_gif](assets/rs-mpc.gif)
 
 ### Learning from demonstrations
 
@@ -57,8 +55,6 @@ Any contributions and suggestions are welcome.
 - [x] [`Behavior Regularized Actor Critic (BRAC)`](https://arxiv.org/abs/1911.11361), [code](rlil/agents/brac.py)
 
 
-![offline](assets/offline.png)
-
 #### Online IL
 
 The online IL algorithms train an agent with a demonstration and interactions with the environment.
@@ -72,8 +68,6 @@ python scripts/continuous/online_il.py [env] [agent (e.g. gail)] [base_agent (e.
 - [x] [`Generative Adversarial Imitation Learning (GAIL)`](https://arxiv.org/abs/1606.03476), [code](rlil/agents/gail.py)
 - [x] [`Learning Robust Rewards with Adversarial Inverse Reinforcement Learning (AIRL)`](https://arxiv.org/abs/1710.11248), [code](rlil/agents/airl.py)
 - [x] [`Soft Q Imitation Learning (SQIL)`](https://arxiv.org/abs/1905.11108), [code](rlil/memory/sqil_wrapper.py)
-
-![online_il](assets/online_il.png)
 
 
 ### Others
