@@ -10,6 +10,4 @@ from rlil.environments import ENVS
 gym.make(ENVS["half_front_legs_ant"])
 ```
 
-See [rlil/environments/\_\_init\_\_.py](rlil/environments/__init__.py) for the available environments.
-
 ![mismatch](https://github.com/syuntoku14/pytorch-rl-il/blob/develop/assets/different_gait.gif)
